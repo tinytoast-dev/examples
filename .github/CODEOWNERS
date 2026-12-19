@@ -1,0 +1,4 @@
+/specs/**                 @tinytoast-dev/spec-owners
+/**/specs/**              @tinytoast-dev/spec-owners
+/tinytoast.json           @tinytoast-dev/spec-owners
+/.github/workflows/**     @tinytoast-dev/platform-security

@@ -1,0 +1,20 @@
+{
+  "allowPaths": [
+    "typescript/src/**",
+    "python/src/**",
+    "go/src/**",
+    "kotlin/src/**",
+    "swift/Sources/**"
+  ],
+  "lockSpecs": [
+    "**/specs/**",
+    "**/*.spec.*",
+    "**/*_spec.*",
+    "**/*Spec.kt",
+    "**/*Spec.swift",
+    ".github/workflows/**",
+    "tinytoast.json"
+  ],
+  "maxChangedLines": 200,
+  "blockOnCapabilityEscalation": true
+}
