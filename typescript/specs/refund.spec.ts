@@ -1,4 +1,4 @@
-import { defineSpec } from 'tinytoast';
+import { defineSpec } from '@tinytoast/sdk';
 import { proratedRefund } from '../src/refund';
 
 export const refundSpec = defineSpec({

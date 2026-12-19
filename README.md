@@ -5,11 +5,11 @@ Runnable 5-language behavioral verification reference repository for **TypeScrip
 ## Run Locally
 
 ```sh
-npx tinytoast verify typescript/specs
-npx tinytoast verify python/specs
-npx tinytoast verify go/specs
-npx tinytoast verify kotlin/specs
-npx tinytoast verify swift/specs
+npx @tinytoast/cli verify typescript/specs
+npx @tinytoast/cli verify python/specs
+npx @tinytoast/cli verify go/specs
+npx @tinytoast/cli verify kotlin/specs
+npx @tinytoast/cli verify swift/specs
 ```
 
 ## Modules Included
