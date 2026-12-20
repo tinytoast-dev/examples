@@ -3,13 +3,18 @@
     "typescript/src/**",
     "python/src/**",
     "go/src/**",
+    "rust/src/**",
+    "java/src/**",
     "kotlin/src/**",
-    "swift/Sources/**"
+    "swift/Sources/**",
+    "c/src/**",
+    "cpp/src/**"
   ],
   "lockSpecs": [
     "**/specs/**",
     "**/*.spec.*",
     "**/*_spec.*",
+    "**/*Spec.java",
     "**/*Spec.kt",
     "**/*Spec.swift",
     ".github/workflows/**",
