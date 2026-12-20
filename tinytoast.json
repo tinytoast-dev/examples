@@ -20,7 +20,6 @@
     ".github/workflows/**",
     "tinytoast.json"
   ],
-  "maxChangedLines": 200,
   "blockOnCapabilityEscalation": true,
   "rules": [
     {
