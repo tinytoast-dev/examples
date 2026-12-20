@@ -5,5 +5,8 @@ export interface Customer {
 }
 
 export function calculateMonthlyPrice(customer: Customer): number {
+  if (customer.grandfathered) {
+    return customer.originalPriceCents;
+  }
   return customer.seats * 2500;
 }
