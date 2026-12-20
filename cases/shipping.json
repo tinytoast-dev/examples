@@ -1,0 +1,56 @@
+[
+  {
+    "label": "$100 cart · $1 off",
+    "id": "free-shipping-ts-0",
+    "targetId": "ts:src/shipping.ts#qualifiesForFreeShipping",
+    "args": [
+      100,
+      1
+    ]
+  },
+  {
+    "label": "$100 cart · no discount",
+    "id": "free-shipping-ts-1",
+    "targetId": "ts:src/shipping.ts#qualifiesForFreeShipping",
+    "args": [
+      100,
+      0
+    ]
+  },
+  {
+    "label": "$99 cart · no discount",
+    "id": "free-shipping-ts-2",
+    "targetId": "ts:src/shipping.ts#qualifiesForFreeShipping",
+    "args": [
+      99,
+      0
+    ]
+  },
+  {
+    "label": "$100 cart · $1 off",
+    "id": "free-shipping-py-0",
+    "targetId": "py:src/shipping.py#qualifies_for_free_shipping",
+    "args": [
+      100,
+      1
+    ]
+  },
+  {
+    "label": "$100 cart · no discount",
+    "id": "free-shipping-py-1",
+    "targetId": "py:src/shipping.py#qualifies_for_free_shipping",
+    "args": [
+      100,
+      0
+    ]
+  },
+  {
+    "label": "$99 cart · no discount",
+    "id": "free-shipping-py-2",
+    "targetId": "py:src/shipping.py#qualifies_for_free_shipping",
+    "args": [
+      99,
+      0
+    ]
+  }
+]

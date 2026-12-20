@@ -1,0 +1,4 @@
+.tinytoast/
+bundle*.json
+receipt*.json
+__pycache__/

@@ -1,0 +1,86 @@
+[
+  {
+    "label": "Member of another team",
+    "id": "tenant-access-ts-0",
+    "targetId": "ts:src/access.ts#canViewDocument",
+    "args": [
+      {
+        "tenantId": "oak",
+        "role": "member"
+      },
+      {
+        "tenantId": "elm"
+      }
+    ]
+  },
+  {
+    "label": "Member of the same team",
+    "id": "tenant-access-ts-1",
+    "targetId": "ts:src/access.ts#canViewDocument",
+    "args": [
+      {
+        "tenantId": "elm",
+        "role": "member"
+      },
+      {
+        "tenantId": "elm"
+      }
+    ]
+  },
+  {
+    "label": "Guest of another team",
+    "id": "tenant-access-ts-2",
+    "targetId": "ts:src/access.ts#canViewDocument",
+    "args": [
+      {
+        "tenantId": "oak",
+        "role": "guest"
+      },
+      {
+        "tenantId": "elm"
+      }
+    ]
+  },
+  {
+    "label": "Member of another team",
+    "id": "tenant-access-py-0",
+    "targetId": "py:src/access.py#can_view_document",
+    "args": [
+      {
+        "tenant_id": "oak",
+        "role": "member"
+      },
+      {
+        "tenant_id": "elm"
+      }
+    ]
+  },
+  {
+    "label": "Member of the same team",
+    "id": "tenant-access-py-1",
+    "targetId": "py:src/access.py#can_view_document",
+    "args": [
+      {
+        "tenant_id": "elm",
+        "role": "member"
+      },
+      {
+        "tenant_id": "elm"
+      }
+    ]
+  },
+  {
+    "label": "Guest of another team",
+    "id": "tenant-access-py-2",
+    "targetId": "py:src/access.py#can_view_document",
+    "args": [
+      {
+        "tenant_id": "oak",
+        "role": "guest"
+      },
+      {
+        "tenant_id": "elm"
+      }
+    ]
+  }
+]

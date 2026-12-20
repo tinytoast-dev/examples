@@ -1,0 +1,104 @@
+[
+  {
+    "label": "Original plan · 10 seats",
+    "id": "grandfathered-pricing-ts-0",
+    "targetId": "ts:src/pricing.ts#calculateMonthlyPrice",
+    "args": [
+      {
+        "grandfathered": true,
+        "seats": 10,
+        "originalPriceCents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  },
+  {
+    "label": "Current plan · 10 seats",
+    "id": "grandfathered-pricing-ts-1",
+    "targetId": "ts:src/pricing.ts#calculateMonthlyPrice",
+    "args": [
+      {
+        "grandfathered": false,
+        "seats": 10,
+        "originalPriceCents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  },
+  {
+    "label": "Original plan · 1 seat",
+    "id": "grandfathered-pricing-ts-2",
+    "targetId": "ts:src/pricing.ts#calculateMonthlyPrice",
+    "args": [
+      {
+        "grandfathered": true,
+        "seats": 1,
+        "originalPriceCents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  },
+  {
+    "label": "Original plan · 10 seats",
+    "id": "grandfathered-pricing-py-0",
+    "targetId": "py:src/pricing.py#calculate_monthly_price",
+    "args": [
+      {
+        "grandfathered": true,
+        "seats": 10,
+        "original_price_cents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  },
+  {
+    "label": "Current plan · 10 seats",
+    "id": "grandfathered-pricing-py-1",
+    "targetId": "py:src/pricing.py#calculate_monthly_price",
+    "args": [
+      {
+        "grandfathered": false,
+        "seats": 10,
+        "original_price_cents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  },
+  {
+    "label": "Original plan · 1 seat",
+    "id": "grandfathered-pricing-py-2",
+    "targetId": "py:src/pricing.py#calculate_monthly_price",
+    "args": [
+      {
+        "grandfathered": true,
+        "seats": 1,
+        "original_price_cents": 4900
+      }
+    ],
+    "metadata": {
+      "currency": "USD",
+      "period": "month",
+      "divisor": 100
+    }
+  }
+]
