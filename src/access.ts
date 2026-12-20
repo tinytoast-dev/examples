@@ -7,8 +7,5 @@ export interface Doc {
 }
 
 export function canViewDocument(viewer: Viewer, doc: Doc): boolean {
-  if (viewer.tenantId !== doc.tenantId) {
-    return false;
-  }
   return viewer.role === 'admin' || viewer.role === 'member';
 }
