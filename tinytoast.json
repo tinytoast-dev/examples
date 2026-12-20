@@ -21,5 +21,19 @@
     "tinytoast.json"
   ],
   "maxChangedLines": 200,
-  "blockOnCapabilityEscalation": true
+  "blockOnCapabilityEscalation": true,
+  "rules": [
+    {
+      "id": "pure-refund",
+      "title": "Refund calculation must remain pure (no network or env access)",
+      "paths": [
+        "typescript/src/**"
+      ],
+      "forbid": [
+        "fetch(",
+        "process.env."
+      ],
+      "severity": "block"
+    }
+  ]
 }
